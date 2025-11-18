@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: white;
+}
+
+.header {
+    background-color: blue;
+    padding: 20px;
+}
+
+.content {
+    text-align: center;
+}
+a {
+    color: white;
+    text-decoration-line: none;
+}
+
+li{
+    display: inline-block;
+    list-style: none;
+    padding: 0px 10px 0px 10px;
+    font-weight: 900;
+}
+
+a:hover {
+    color: black;
+}
+
+.hero {
+    text-align: center;
+    padding: 20px;
+}
+
+div.gallery {
+    display: flex;
+    flex-direction: row;
+}
+
+div.gallery-item {
+    margin: 5px;
+    width: 400px;
+}
+
+div.gallery-item img {
+    width: 100%;
+    height: 70%;
+    border-radius: 10px;
+}
+
+div.gallery-item div.desc {
+    padding: 5px;
+    text-align: center;
+}
+
+h1.products-title {
+    text-align: center;
+    padding: 20px;
+}
+
+div.products-gallery {
+    display: flex;
+    flex-direction: row;
+}
+
+div.products {
+    margin: 5px;
+    width: 300px;
+}
+
+div.products img {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+}
+
+div.products div.desc {
+    padding: 5px;
+    text-align: center;
+}
+
+div.footer {
+    background-color: blue;
+    padding: 20px;
+    text-align: center;
+}
+
+div.buttons {
+    display:Flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button.add {
+    width:100px;
+    padding: 10px;
+    background-color: green;
+    border: 2px solid white;
+    border-radius: 10px;
+    color: white;
+}
+
+button.remove {
+    width:100px;
+    padding: 10px;
+    background-color: red;
+    border: 2px solid white;
+    border-radius: 10px;
+    color: white;
+}
+
+div.contact-banner {
+    text-align: center;
+}
+
+div.contact {
+    background-color:blue;
+    margin: 10px 400px 0px 400px;
+    padding: 20px 30px 20px 30px;
+    border-radius: 10px;
+}
+
+input[type="text"] {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+}
+
+div.maps {
+    display: flex;
+    padding-top: 20px;
+    width:80%;
+
+}
+div.maps-img img{
+    top: 0;
+    margin: 5px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+div.aside {
+    position: absolute;
+    top: 100px;
+    right:8px;
+    z-index: -1;
+    width: 20%;
+    height: 130%;
+    background-color: rgb(21, 21, 21);
+    border: 1px solid white;
+    color: white;
+    text-align: center;
+}
+
+div.aside img{
+    width: 200px;
+}
